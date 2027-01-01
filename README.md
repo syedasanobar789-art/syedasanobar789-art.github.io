@@ -5,7 +5,9 @@ A modern, responsive, and professionally designed personal portfolio website sho
 
 Dashboard Preview
 
-"Portfolio Dashboard" (dashboard.png)
+## Portfolio Dashboard
+
+![Personal Portfolio Dashboard](1798819074112.png)
 
 About the Project
 
